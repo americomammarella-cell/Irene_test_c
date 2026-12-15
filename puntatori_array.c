@@ -10,11 +10,8 @@ int main(void) {
 
     num_nl = 0;
     punt_array = numeri;
-    
+
     printf("Elenco delle lettere e numerosita' nella stringa inserita:\n");
-    for (j = 0; j < num_nl; j++) {
-        printf("Lettera '%c': %d volte\n", lettere[j], num_lettere[j]);
-    }
 
     return 0;
 }
