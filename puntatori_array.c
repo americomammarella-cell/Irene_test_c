@@ -12,6 +12,7 @@ int main(void) {
     punt_array = numeri;
 
     printf("numeri[1]=%d:\n", numeri[1]);
+    printf("punt_array = %p, elem 2 = %d:\n", punt_array, *(punt_array+2));
 
     return 0;
 }
