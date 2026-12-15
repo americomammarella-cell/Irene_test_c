@@ -11,7 +11,7 @@ int main(void) {
     num_nl = 0;
     punt_array = numeri;
 
-    printf("Elenco delle lettere e numerosita' nella stringa inserita:\n");
+    printf("numeri[0]=:\n");
 
     return 0;
 }
