@@ -11,7 +11,7 @@ int main(void) {
     num_nl = 0;
     punt_array = numeri;
 
-    printf("numeri[0]=%d:\n", numeri[0]);
+    printf("numeri[1]=%d:\n", numeri[1]);
 
     return 0;
 }
