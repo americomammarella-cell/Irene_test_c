@@ -11,7 +11,8 @@ int main(void) {
     num_nl = 0;
     punt_array = numeri;
 
-    printf("numeri[0]=:\n");
+    printf("numeri[0]=%d:\n");
+    printf("Numero di permutazioni: %d\n", num_perm);
 
     return 0;
 }
