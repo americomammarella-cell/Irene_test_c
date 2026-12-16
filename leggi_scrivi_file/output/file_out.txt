@@ -1,0 +1,60 @@
+100001Mario Rossi                   Analisi Matematica            1224
+100002Giulia Bianchi                Architettura dei Calcolatori  0628
+100003Luca Romano                   Basi di Dati                  0921
+100004Sara Colombo                  Ingegneria del Software       0630
+100005Marco Ferrari                 Programmazione                1219
+100006Anna Ricci                    Statistica                    0627
+100007Francesco Esposito            Reti di Calcolatori           0923
+100008Chiara Marino                 Fisica                        0929
+100009Andrea Greco                  Algebra Lineare               0618
+100010Elisa Conti                   Sistemi Operativi             0926
+100011Davide Gallo                  Analisi Matematica            1222
+100012Martina Costa                 Architettura dei Calcolatori  0625
+100013Alessandro Fontana            Basi di Dati                  0924
+100014Valentina De Luca             Ingegneria del Software       0628
+100015Matteo Mancini                Programmazione                1221
+100016Federica Rinaldi              Statistica                    0630
+100017Paolo Bruno                   Reti di Calcolatori           0919
+100018Silvia Lombardi               Fisica                        0927
+100019Gabriele Moretti              Algebra Lineare               0623
+100020Laura Pellegrini              Sistemi Operativi             0929
+100001Mario Rossi                   Analisi Matematica            1226
+100002Giulia Bianchi                Architettura dei Calcolatori  0622
+100003Luca Romano                   Basi di Dati                  0925
+100004Sara Colombo                  Ingegneria del Software       0624
+100005Marco Ferrari                 Programmazione                1228
+100006Anna Ricci                    Statistica                    0621
+100007Francesco Esposito            Reti di Calcolatori           0930
+100008Chiara Marino                 Fisica                        0919
+100009Andrea Greco                  Algebra Lineare               0627
+100010Elisa Conti                   Sistemi Operativi             0923
+100011Davide Gallo                  Analisi Matematica            1229
+100012Martina Costa                 Architettura dei Calcolatori  0618
+100013Alessandro Fontana            Basi di Dati                  0926
+100014Valentina De Luca             Ingegneria del Software       0622
+100015Matteo Mancini                Programmazione                1225
+100016Federica Rinaldi              Statistica                    0624
+100017Paolo Bruno                   Reti di Calcolatori           0928
+100018Silvia Lombardi               Fisica                        0921
+100019Gabriele Moretti              Algebra Lineare               0630
+100020Laura Pellegrini              Sistemi Operativi             0919
+100001Mario Rossi                   Analisi Matematica            1223
+100002Giulia Bianchi                Architettura dei Calcolatori  0629
+100003Luca Romano                   Basi di Dati                  0918
+100004Sara Colombo                  Ingegneria del Software       0626
+100005Marco Ferrari                 Programmazione                1222
+100006Anna Ricci                    Statistica                    0625
+100007Francesco Esposito            Reti di Calcolatori           0924
+100008Chiara Marino                 Fisica                        0928
+100009Andrea Greco                  Algebra Lineare               0621
+100010Elisa Conti                   Sistemi Operativi             0930
+100011Davide Gallo                  Analisi Matematica            1219
+100012Martina Costa                 Architettura dei Calcolatori  0627
+100013Alessandro Fontana            Basi di Dati                  0923
+100014Valentina De Luca             Ingegneria del Software       0629
+100015Matteo Mancini                Programmazione                1218
+100016Federica Rinaldi              Statistica                    0626
+100017Paolo Bruno                   Reti di Calcolatori           0922
+100018Silvia Lombardi               Fisica                        0925
+100019Gabriele Moretti              Algebra Lineare               0624
+100020Laura Pellegrini              Sistemi Operativi             0928
